@@ -1,0 +1,9 @@
+{
+    "java.project.sourcePaths": [
+        "unipackege"
+    ],
+    "java.project.referencedLibraries": [
+        "unipackege\\lib\\mysql-connector-j-9.0.0.jar"
+    ],
+    "java.project.outputPath": "unipackege\\bin"
+}
